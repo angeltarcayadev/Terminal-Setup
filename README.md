@@ -1,111 +1,205 @@
-# 🚀 Ultimate PowerShell Terminal Setup
+# 🎨 Terminal Setup Style
 
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+### Extensión de VS Code · 27 temas para tu terminal integrada
 
-Transforma tu aburrida consola de Windows en una terminal moderna, rápida y con estilo hacker en menos de un minuto. Este repositorio utiliza **Oh My Posh** y **Terminal-Icons** configurados automáticamente.
+[![Terminal Setup Style](https://angeltarcaya.vercel.app/assets/img/projects/terminal-setup.jpg)](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style)
 
-## 📸 Vistazo a la Terminal
+[![Versión](https://img.shields.io/github/v/release/angeltarcayadev/terminal-setup-style?label=versi%C3%B3n&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style/releases)
+[![Stars](https://img.shields.io/github/stars/angeltarcayadev/terminal-setup-style?label=estrellas&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style)
+[![Licencia](https://img.shields.io/github/license/angeltarcayadev/terminal-setup-style?label=licencia&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style/blob/main/LICENSE)
+![TypeScript](https://img.shields.io/badge/TypeScript-VS_Code_API-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**Banner de bienvenida y estructura de línea de comandos:**
-<img width="1851" height="655" alt="Terminal principal" src="https://github.com/user-attachments/assets/758f9b1d-58a1-45d0-83cf-fa9b6c78c5b1" />
+Extensión para **Visual Studio Code** que inyecta temas de Oh My Posh en la terminal integrada, con indicadores de Git, tiempo de ejecución, batería y entorno de Python o Node.
 
-**Módulos en acción (Rutas, Git y lenguajes):**
-<img width="1851" height="584" alt="Terminal en proyecto" src="https://github.com/user-attachments/assets/f9b9adee-50f7-45a1-89f4-295af79246b7" />
+> 🖼️ **27 temas** para elegir desde la configuración de VS Code, con vista previa más abajo.
+
+> 💻 ¿Usás Windows Terminal fuera de VS Code? **[Terminal-Setup](https://github.com/angeltarcayadev/Terminal-Setup)** instala el mismo estilo con un solo comando.
+
+## Instalala
+
+[![Marketplace](https://img.shields.io/badge/Marketplace-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=101010)](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style)
+[![Releases](https://img.shields.io/badge/Descargar-.vsix-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/angeltarcayadev/terminal-setup-style/releases)
+
+## 💡 Acerca del proyecto
+
+Lo que comenzó como un pequeño experimento, resultó en una extensión altamente personalizable para **Visual Studio Code** que inyecta temas visuales atractivos directamente en tu terminal integrada. Disfruta de indicadores visuales de Git, tiempo de ejecución, nivel de batería, entorno virtual (Python, Node, etc) y más.
+
+## 📦 Instalación
+
+**Opción rápida:** instalala desde el [Marketplace de VS Code](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style).
+
+**Desde VS Code:**
+
+1. Abre **Visual Studio Code**.
+2. Ve a la sección de **Extensiones** (Ctrl+Shift+X).
+3. Busca **Terminal Setup Style**.
+4. Haz clic en **Instalar**.
+5. *Nota:* Asegúrate de tener una fuente Nerd Font instalada en tu sistema (ej. *FiraCode Nerd Font Mono*) y configurada en `terminal.integrated.fontFamily` para ver los iconos correctamente.
+
+## 🚀 Uso y Configuración
+
+Después de instalar, puedes cambiar el tema directamente desde las configuraciones:
+1. Abre la **Configuración** (`Ctrl + ,`) y busca **Terminal Setup Style**.
+2. Selecciona un tema de la lista desplegable. ¡Los cambios se aplicarán al instante en tus nuevas terminales!
+
+## 🖼️ Galería de Temas
+
+Aquí tienes un vistazo de los **27 increíbles temas** que puedes elegir.
+
+<table width="100%">
+  <tr>
+    <td align="center">
+      <b>oficial_premium</b><br>
+      <img src="assets/img/oficial_premium.png" alt="oficial_premium" width="100%">
+    </td>
+    <td align="center">
+      <b>cyberpunk</b><br>
+      <img src="assets/img/cyberpunk.png" alt="cyberpunk" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>dracula</b><br>
+      <img src="assets/img/dracula.png" alt="dracula" width="100%">
+    </td>
+    <td align="center">
+      <b>hacker</b><br>
+      <img src="assets/img/hacker.png" alt="hacker" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>tokyonight_storm</b><br>
+      <img src="assets/img/tokyo.png" alt="tokyonight_storm" width="100%">
+    </td>
+    <td align="center">
+      <b>monokai</b><br>
+      <img src="assets/img/monokai.png" alt="monokai" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>blue-owl</b><br>
+      <img src="assets/img/ocean.png" alt="blue-owl" width="100%">
+    </td>
+    <td align="center">
+      <b>synthwave</b><br>
+      <img src="assets/img/synthwave.png" alt="synthwave" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>gruvbox</b><br>
+      <img src="assets/img/gruvbox.png" alt="gruvbox" width="100%">
+    </td>
+    <td align="center">
+      <b>minimal</b><br>
+      <img src="assets/img/minimal.png" alt="minimal" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>catppuccin_mocha</b><br>
+      <img src="assets/img/catppuccin.png" alt="catppuccin_mocha" width="100%">
+    </td>
+    <td align="center">
+      <b>cobalt2</b><br>
+      <img src="assets/img/cobalt2.png" alt="cobalt2" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>night-owl</b><br>
+      <img src="assets/img/night-owl.png" alt="night-owl" width="100%">
+    </td>
+    <td align="center">
+      <b>nord</b><br>
+      <img src="assets/img/nord.png" alt="nord" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>agnoster</b><br>
+      <img src="assets/img/agnoster.png" alt="agnoster" width="100%">
+    </td>
+    <td align="center">
+      <b>material</b><br>
+      <img src="assets/img/material.png" alt="material" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>spaceship</b><br>
+      <img src="assets/img/spaceship.png" alt="spaceship" width="100%">
+    </td>
+    <td align="center">
+      <b>powerlevel10k_rainbow</b><br>
+      <img src="assets/img/powerlevel10k.png" alt="powerlevel10k_rainbow" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>paradox</b><br>
+      <img src="assets/img/paradox.png" alt="paradox" width="100%">
+    </td>
+    <td align="center">
+      <b>custom_pastel</b><br>
+      <img src="assets/img/custom_pastel.png" alt="custom_pastel" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>custom_palette</b><br>
+      <img src="assets/img/custom_palette.png" alt="custom_palette" width="100%">
+    </td>
+    <td align="center">
+      <b>custom_minimal</b><br>
+      <img src="assets/img/custom_minimal.png" alt="custom_minimal" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>custom_powerline</b><br>
+      <img src="assets/img/custom_powerline.png" alt="custom_powerline" width="100%">
+    </td>
+    <td align="center">
+      <b>custom_split</b><br>
+      <img src="assets/img/custom_split.png" alt="custom_split" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>custom_neon</b><br>
+      <img src="assets/img/custom_neon.png" alt="custom_neon" width="100%">
+    </td>
+    <td align="center">
+      <b>custom_aqua</b><br>
+      <img src="assets/img/custom_aqua.png" alt="custom_aqua" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="50%">
+      <b>custom_dev</b><br>
+      <img src="assets/img/custom_dev.png" alt="custom_dev" width="50%">
+    </td>
+  </tr>
+</table>
+
+## 📜 Novedades de Desarrollo
+
+¿Quieres saber qué hay de nuevo en esta versión o ver el historial de actualizaciones? Revisa nuestro **[Registro de Cambios (Changelog)](CHANGELOG.md)** para enterarte de todas las mejoras, nuevos temas y correcciones.
 
 ---
+## 🔗 Proyecto relacionado
 
-## 🚀 Próximas Actualizaciones y Feedback
+¿Usás Windows Terminal o PowerShell fuera de VS Code? **[Terminal-Setup](https://github.com/angeltarcayadev/Terminal-Setup)** instala el mismo estilo con un solo comando.
 
-Este proyecto se mantendrá en **desarrollo activo**. Más adelante se vendrán nuevas cosas, como esquemas de colores alternativos, soporte para más módulos de programación y optimizaciones de rendimiento.
+## Autor
 
-¿Tienes alguna sugerencia genial o te gustaría ver alguna función nueva? 
-* 💡 Abre un [Issue](https://github.com/angeltarcayadev/Terminal-Setup/issues) para dejar tus ideas.
-* 🛠️ ¡Todo feedback, idea o *Pull Request* de la comunidad es súper bienvenido!
+**Angel Eduardo Tarcaya** · Desarrollador web · Datos e IA · Jujuy, Argentina
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-angeltarcaya.vercel.app-E02D2D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://angeltarcaya.vercel.app/proyectos/terminal-setup/)
+[![GitHub](https://img.shields.io/badge/GitHub-angeltarcayadev-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/angeltarcayadev)
+[![Email](https://img.shields.io/badge/Email-angeltarcaya.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:angeltarcaya.dev@gmail.com)
 
----
-
-## ✨ Características
-
-- 🎨 **Arte ASCII Dinámico:** Un banner impactante cada vez que abres tu consola.
-- ⚡ **Instalación One-Liner:** Se instala con un solo comando, configurando permisos y dependencias.
-- 📥 **Descarga Automática de Fuentes**: Instala Nerd Fonts (FiraCode y Caskaydia) silenciosamente sin pedir permisos de administrador.
-- ☁️ **Sincronización en la Nube**: Los diseños de la terminal descargan dinámicamente sus estructuras desde la nube, asegurando calidad premium sin copias baratas.
-- 🧠 **Módulos Inteligentes:** Los indicadores de Git, Node.js y Python solo aparecen cuando estás dentro de un proyecto que los necesita.
-- 🎛️ **Altamente Personalizable:** Cambia temas y arte ASCII con facilidad.
-  *(Tip: Puedes generar tu propio arte ASCII gigante en [TAAG Generator](https://patorjk.com/software/taag/#p=display&f=ANSI%20Shadow))*
-
----
-
-## ⚡ Instalación Rápida
-
-Abre **PowerShell como Administrador**, copia este comando, pégalo y presiona **Enter**. ¡Eso es todo!
-
-```powershell
-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force; irm "https://raw.githubusercontent.com/angeltarcayadev/Terminal-Setup/main/install.ps1" | iex
-```
-
----
-
-## 🛠️ Cómo Personalizarlo para ti
-
-Si quieres clonar este estilo pero usar tu propio nombre y colores:
-
-1. Clona o descarga este repositorio.
-2. Abre `install.ps1` en tu editor de código favorito.
-3. Modifica la **ZONA DE CONFIGURACIÓN** en las primeras líneas:
-
-```powershell
-$MiNombre = "Tu Nombre"
-$temaElegido = "dracula"
-$ColorArteAscii = "Magenta"
-```
-
-4. Ejecuta el script localmente:
-
-```powershell
-.\install.ps1
-```
-
----
-
-## 🔤 Fuentes Nerd Fonts (Automático)
-
-Para que los iconos de carpetas y herramientas se rendericen correctamente, es obligatorio usar una fuente parcheada.
-
-¡Buenas noticias! El script instalador ahora **descarga e instala automáticamente** la fuente necesaria (*FiraCode Nerd Font Mono*) en tu perfil, sin requerir permisos de administrador.
-
-*Nota: Solo si experimentas algún fallo en la descarga automática, puedes instalarlas manualmente desde la página de [Nerd Fonts](https://www.nerdfonts.com/).*
-
-### ¿Qué pasa si no veo los iconos? (Configuración manual en VS Code)
-Si instalaste las fuentes pero VS Code aún no muestra los iconos correctamente, sigue estos pasos:
-1. Abre VS Code y ve a **Configuración** (`Ctrl + ,` o `Cmd + ,`).
-2. Escribe **terminal font** en el buscador.
-3. En la opción **Terminal > Integrated: Font Family**, escribe exactamente:
-```json
-'FiraCode Nerd Font Mono'
-```
-
-### Configuración en Windows Terminal
-Si usas la aplicación *Windows Terminal* de Microsoft Store:
-1. Abre *Windows Terminal* y ve a **Configuración** (`Ctrl + ,`).
-2. Selecciona **Predeterminados** (o el perfil de PowerShell).
-3. Ve a la pestaña **Apariencia**.
-4. En **Fuente** (*Font Face*), selecciona:
-> FiraCode Nerd Font Mono
-
-5. Haz clic en **Guardar**.
-
----
-
-## 👨‍💻 Desarrollado por
-
-**Angel Eduardo Tarcaya**
-
----
-
-## ⭐ Apóyame
-
-Si este proyecto te fue útil, considera darle una **⭐ estrella** al repositorio para apoyar el desarrollo.
+Licencia [MIT](LICENSE).
